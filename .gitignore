@@ -1,0 +1,13 @@
+node_modules/
+.env
+reports/screenshots/
+reports/playwright-html/
+reports/playwright-results.json
+blob-report/
+playwright-report/
+test-results/
+fixtures/auth-state.json
+*.snap
+.DS_Store
+__pycache__/
+*.py[cod]
